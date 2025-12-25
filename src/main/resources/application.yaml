@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ms-transfer
+  datasource:
+    url: jdbc:postgresql://localhost:5433/transfer
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8082
+
+client:
+  urls:
+    ms-card: http://localhost:8080/v1/cards
